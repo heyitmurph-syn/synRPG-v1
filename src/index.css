@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-hearth-950: #120F0D;
+  --color-hearth-900: #1B1613;
+  --color-hearth-850: #241E19;
+  --color-hearth-800: #302822;
+  --color-hearth-700: #42372E;
+  --color-amber-glow: #E2A336;
+  --color-amber-hover: #ECA93E;
+  --color-parchment: #F5EFE6;
+  --color-stone-warm: #B8A99A;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #120f0d;
+    color: #f5efe6;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Subtle warm scrollbar for chat & side panel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #120f0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #352c25;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b3e34;
+}

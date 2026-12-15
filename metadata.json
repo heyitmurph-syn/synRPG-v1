@@ -1,0 +1,6 @@
+{
+  "name": "GameTable",
+  "description": "A cozy dark-fantasy two-monitor tabletop RPG workspace with a Control screen and a live-synced Stage screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
